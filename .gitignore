@@ -1,0 +1,62 @@
+# .gitignore — SafeVault
+# Ignore build outputs, user files, IDE folders, databases, and logs
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+
+# Build directories
+bin/
+obj/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Dotnet artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish output
+publish/
+wwwroot/node_modules/
+
+# Test results
+TestResults/
+*.trx
+
+# Logs
+*.log
+logs/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Database files (SQLite)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Secrets and certificates
+secrets.json
+appsettings.*.Local.json
+*.pfx
+*.key
+*.pem
+
+# Coverage
+coverage/
+*.coverage
+
+# Misc
+*.user
+*.suo
+*.userosscache
+*.rsuser
+*.opendb
+*.VC.db
